@@ -1,0 +1,6 @@
+{
+  "name": "Vanguard Fitness",
+  "description": "Premium personal training and coaching platform with real-time booking and trainer management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Booking System", "Admin Dashboard", "Supabase Integration"]
+}
